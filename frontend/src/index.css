@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --paper: #f6f5f1;
+  --surface: #fffefb;
+  --sunken: #eceae4;
+  --ink: #171716;
+  --muted: #65635d;
+  --line: #dedbd3;
+  --signal: #c93806;
+  --on-signal: #ffffff;
+  --ok: #1c7446;
+  --warn: #8a5a00;
+  --danger: #b42318;
+}
+.dark {
+  color-scheme: dark;
+  --paper: #0f0f0e;
+  --surface: #181817;
+  --sunken: #222220;
+  --ink: #f0efea;
+  --muted: #a09d95;
+  --line: #31302d;
+  --signal: #ff6a35;
+  --on-signal: #160702;
+  --ok: #56c48b;
+  --warn: #e3ad48;
+  --danger: #ff7a70;
+}
+
+@theme inline {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-signal: var(--signal);
+  --color-on-signal: var(--on-signal);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    transition: background-color 200ms, color 200ms;
+  }
+  :focus-visible {
+    outline: 2px solid var(--signal);
+    outline-offset: 2px;
+  }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@utility eyebrow {
+  @apply font-mono text-[11px] uppercase tracking-[0.14em] text-muted;
+}
+@utility num {
+  @apply font-mono tabular-nums;
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+@keyframes tick { 30% { color: var(--signal); transform: translateY(-2px); } }
+.animate-rise { animation: rise 420ms var(--ease-out-soft) both; }
+.animate-tick { display: inline-block; animation: tick 700ms var(--ease-out-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,36 @@
+# Kova Store · Supabase local para desarrollo (`supabase start`).
+# Solo lo que se aparta de los valores por defecto del CLI.
+project_id = "kova-store"
+
+[api]
+port = 54321
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 17
+
+[db.seed]
+# Los datos de demostración los carga la API: POST /api/v1/demo/seed
+enabled = false
+
+[studio]
+port = 54323
+
+[inbucket]
+port = 54324
+
+[auth]
+site_url = "http://localhost:5173"
+# La API solo acepta JWT firmados con clave asimétrica. Se genera con:
+#   node supabase/local.mjs keys
+signing_keys_path = "./signing_keys.json"
+
+[auth.email]
+enable_confirmations = false
+
+[analytics]
+enabled = false
+
+[edge_runtime]
+enabled = false
