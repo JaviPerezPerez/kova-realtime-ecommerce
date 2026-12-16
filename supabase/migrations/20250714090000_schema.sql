@@ -1,4 +1,4 @@
--- Kova Store · esquema base (julio 2025)
+-- Kova Store · esquema base (diciembre 2026)
 -- Todo el dinero se guarda en céntimos (integer). Nunca float.
 
 create extension if not exists pg_trgm with schema extensions;

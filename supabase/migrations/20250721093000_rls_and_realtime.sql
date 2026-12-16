@@ -1,4 +1,4 @@
--- Kova Store · privilegios, Row Level Security y Realtime (julio 2025)
+-- Kova Store · privilegios, Row Level Security y Realtime (diciembre 2026)
 --
 -- Dos capas: GRANT decide qué operaciones y columnas existen para cada rol;
 -- RLS decide sobre qué filas. Se parte de cero y se concede lo mínimo.

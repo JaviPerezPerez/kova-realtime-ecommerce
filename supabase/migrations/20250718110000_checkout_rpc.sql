@@ -1,4 +1,4 @@
--- Kova Store · funciones transaccionales (julio 2025)
+-- Kova Store · funciones transaccionales (diciembre 2026)
 --
 -- Son SECURITY INVOKER y solo ejecutables por service_role (ver grants al final):
 -- las llama FastAPI después de verificar el JWT y el pago. Si `authenticated`

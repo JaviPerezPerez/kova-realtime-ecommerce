@@ -1,4 +1,4 @@
--- Kova Store · búsqueda por inicio de palabra (agosto 2025)
+-- Kova Store · búsqueda por inicio de palabra (diciembre 2026)
 -- Con coincidencia por subcadena, "lum" devolvía el K75 ("aluminio") antes que Lumen.
 
 create or replace function public.search_catalog(p_query text)

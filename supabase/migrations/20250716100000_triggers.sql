@@ -1,4 +1,4 @@
--- Kova Store · helpers y triggers (julio 2025)
+-- Kova Store · helpers y triggers (diciembre 2026)
 
 -- SECURITY DEFINER para leer profiles sin recursión de RLS.
 -- El rol se lee de la tabla y no del JWT: revocar un admin surte efecto al instante.

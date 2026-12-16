@@ -1,4 +1,4 @@
-"""Regresiones de la auditoría de seguridad (septiembre 2025).
+"""Regresiones de la auditoría de seguridad (diciembre 2026).
 
 Cada test reprodujo un fallo real antes de su corrección.
 """

@@ -1,4 +1,4 @@
--- Kova Store · auditoría de seguridad (septiembre 2025)
+-- Kova Store · auditoría de seguridad (diciembre 2026)
 --
 -- La política original solo comprobaba el dueño de la fila. Las claves foráneas
 -- no pasan por RLS, así que por PostgREST se podía meter en el carrito propio una

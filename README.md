@@ -145,7 +145,7 @@ npm test
 
 ## Seguridad
 
-Auditoría manual realizada en septiembre de 2025: revisión de migraciones, políticas y código, seguida de ataques escritos como tests contra la aplicación corriendo. No se ha pasado un pentest externo.
+Auditoría manual realizada en diciembre de 2026: revisión de migraciones, políticas y código, seguida de ataques escritos como tests contra la aplicación corriendo. No se ha pasado un pentest externo.
 
 **Encontrado y corregido**
 
@@ -197,4 +197,4 @@ Es un proyecto de portfolio. Lo que cambiaría antes de cobrarle a alguien:
 
 ---
 
-Septiembre de 2025.
+Diciembre de 2026.

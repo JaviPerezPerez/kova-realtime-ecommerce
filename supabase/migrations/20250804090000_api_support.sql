@@ -1,4 +1,4 @@
--- Kova Store · soporte para la API (agosto 2025)
+-- Kova Store · soporte para la API (diciembre 2026)
 
 -- ── Privacidad de reseñas ────────────────────────────────────────
 -- La lectura pública no debe exponer el UUID interno de cada comprador.

@@ -1,4 +1,4 @@
-// Kova Store · preparación del entorno local (septiembre 2025). Sin dependencias.
+// Kova Store · preparación del entorno local (diciembre 2026). Sin dependencias.
 //
 //   node supabase/local.mjs keys   genera la clave ES256 de Supabase Auth
 //   node supabase/local.mjs env    escribe .env a partir de `supabase status`
